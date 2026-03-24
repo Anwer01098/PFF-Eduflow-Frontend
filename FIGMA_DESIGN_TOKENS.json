@@ -1,0 +1,543 @@
+{
+  "version": "1.0",
+  "name": "EduFlow Design System",
+  "lastUpdated": "2024",
+  "description": "Complete design tokens for EduFlow LMS Platform",
+  
+  "colors": {
+    "primary": {
+      "brand": "#030213",
+      "foreground": "#FFFFFF"
+    },
+    "neutral": {
+      "50": "#F9FAFB",
+      "100": "#F3F3F5",
+      "200": "#E5E5EA",
+      "400": "#A1A1A6",
+      "500": "#717182",
+      "600": "#515159",
+      "700": "#3F3F4F",
+      "900": "#1F1F23"
+    },
+    "blue": {
+      "50": "#F0F9FF",
+      "100": "#E0F2FE",
+      "200": "#BAE6FD",
+      "500": "#0EA5E9",
+      "600": "#0284C7",
+      "700": "#0369A1"
+    },
+    "semantic": {
+      "background": "#FFFFFF",
+      "card": "#FFFFFF",
+      "border": "rgba(0, 0, 0, 0.1)",
+      "muted": "#ECECF0",
+      "mutedForeground": "#717182",
+      "accent": "#E9EBEF",
+      "accentForeground": "#030213",
+      "success": "#10B981",
+      "error": "#D4183D",
+      "warning": "#FBBF24",
+      "info": "#0EA5E9",
+      "input": "transparent",
+      "inputBackground": "#F3F3F5"
+    },
+    "gradients": {
+      "blueToIndigo": {
+        "start": "#0284C7",
+        "end": "#4C1D95"
+      },
+      "greenToEmerald": {
+        "start": "#10B981",
+        "end": "#059669"
+      },
+      "purpleToIndigo": {
+        "start": "#7C3AED",
+        "end": "#4C1D95"
+      },
+      "orangeToAmber": {
+        "start": "#F97316",
+        "end": "#F59E0B"
+      },
+      "redToRose": {
+        "start": "#EF4444",
+        "end": "#FB7185"
+      },
+      "tealToCyan": {
+        "start": "#14B8A6",
+        "end": "#06B6D4"
+      }
+    }
+  },
+
+  "typography": {
+    "fontFamily": "Inter",
+    "fontImport": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "headings": {
+      "h1": {
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      },
+      "h2": {
+        "fontSize": 20,
+        "fontWeight": 500,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      },
+      "h3": {
+        "fontSize": 18,
+        "fontWeight": 500,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      },
+      "h4": {
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      }
+    },
+    "body": {
+      "regular": {
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      },
+      "medium": {
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.5,
+        "letterSpacing": 0
+      }
+    },
+    "label": {
+      "fontSize": 14,
+      "fontWeight": 500,
+      "lineHeight": 1.5,
+      "letterSpacing": 0
+    },
+    "caption": {
+      "fontSize": 12,
+      "fontWeight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": 0
+    },
+    "small": {
+      "fontSize": 14,
+      "fontWeight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": 0
+    }
+  },
+
+  "spacing": {
+    "baseUnit": 8,
+    "0": 0,
+    "1": 4,
+    "1.5": 6,
+    "2": 8,
+    "2.5": 10,
+    "3": 12,
+    "3.5": 14,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "7": 28,
+    "8": 32,
+    "9": 36,
+    "10": 40,
+    "12": 48,
+    "14": 56,
+    "16": 64,
+    "20": 80,
+    "24": 96,
+    "description": "All spacing values in pixels. Base unit is 8px. Use 8px grid throughout."
+  },
+
+  "borderRadius": {
+    "sm": {
+      "value": 6,
+      "note": "calculated as var(--radius) - 4px"
+    },
+    "md": {
+      "value": 8,
+      "note": "calculated as var(--radius) - 2px"
+    },
+    "lg": {
+      "value": 10,
+      "note": "base radius (rounded-2xl in Tailwind)"
+    },
+    "xl": {
+      "value": 14,
+      "note": "calculated as var(--radius) + 4px, rounded-3xl"
+    },
+    "full": {
+      "value": "50%",
+      "note": "for circles/pills"
+    }
+  },
+
+  "shadows": {
+    "sm": {
+      "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)"
+    },
+    "md": {
+      "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+    },
+    "lg": {
+      "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1)"
+    },
+    "xl": {
+      "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1)"
+    },
+    "2xl": {
+      "value": "0 25px 50px -12px rgba(0, 0, 0, 0.25)"
+    },
+    "cardDefault": {
+      "value": "shadow-xl shadow-gray-100",
+      "description": "Used on cards (login, register, etc)"
+    }
+  },
+
+  "components": {
+    "button": {
+      "primary": {
+        "backgroundColor": "#0284C7",
+        "textColor": "#FFFFFF",
+        "borderRadius": 10,
+        "padding": {
+          "small": { "x": 12, "y": 8 },
+          "medium": { "x": 16, "y": 12 },
+          "large": { "x": 24, "y": 12 }
+        },
+        "fontWeight": 500,
+        "states": {
+          "default": { "opacity": 1 },
+          "hover": { "backgroundColor": "#0369A1" },
+          "active": { "scale": 0.99 },
+          "disabled": { "opacity": 0.5 }
+        }
+      },
+      "secondary": {
+        "borderColor": "#E5E5EA",
+        "borderWidth": 2,
+        "textColor": "#515159",
+        "backgroundColor": "transparent",
+        "borderRadius": 10,
+        "padding": {
+          "small": { "x": 12, "y": 8 },
+          "medium": { "x": 16, "y": 12 },
+          "large": { "x": 24, "y": 12 }
+        },
+        "fontWeight": 500
+      },
+      "outline": {
+        "borderColor": "#0284C7",
+        "borderWidth": 2,
+        "textColor": "#0284C7",
+        "backgroundColor": "transparent",
+        "borderRadius": 10
+      },
+      "danger": {
+        "backgroundColor": "#D4183D",
+        "textColor": "#FFFFFF",
+        "borderRadius": 10,
+        "fontWeight": 500
+      }
+    },
+
+    "input": {
+      "borderColor": "#E5E5EA",
+      "borderWidth": 1,
+      "borderRadius": 10,
+      "padding": { "x": 16, "y": 12 },
+      "backgroundColor": "#F3F3F5",
+      "textColor": "#030213",
+      "placeholderColor": "#A1A1A6",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "states": {
+        "default": {
+          "backgroundColor": "#F3F3F5",
+          "borderColor": "#E5E5EA"
+        },
+        "focused": {
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#0284C7",
+          "ringColor": "#0284C7",
+          "ringWidth": 2
+        },
+        "error": {
+          "borderColor": "#D4183D",
+          "backgroundColor": "#FEF2F2"
+        },
+        "disabled": {
+          "opacity": 0.5
+        }
+      }
+    },
+
+    "card": {
+      "default": {
+        "backgroundColor": "#FFFFFF",
+        "borderColor": "#E5E5EA",
+        "borderWidth": 1,
+        "borderRadius": 24,
+        "padding": 24,
+        "shadow": "0 1px 2px 0 rgba(0, 0, 0, 0.05)"
+      },
+      "elevated": {
+        "backgroundColor": "#FFFFFF",
+        "borderColor": "#E5E5EA",
+        "borderWidth": 1,
+        "borderRadius": 24,
+        "padding": 24,
+        "shadow": "0 20px 25px -5px rgba(0, 0, 0, 0.1)"
+      },
+      "interactive": {
+        "backgroundColor": "#FFFFFF",
+        "borderColor": "#E5E5EA",
+        "borderWidth": 1,
+        "borderRadius": 24,
+        "padding": 24,
+        "states": {
+          "hover": {
+            "shadow": "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
+            "scale": 1.02
+          }
+        }
+      }
+    },
+
+    "badge": {
+      "small": {
+        "padding": { "x": 12, "y": 4 },
+        "borderRadius": 8,
+        "fontSize": 12,
+        "fontWeight": 500
+      },
+      "medium": {
+        "padding": { "x": 16, "y": 6 },
+        "borderRadius": 8,
+        "fontSize": 12,
+        "fontWeight": 500
+      },
+      "colors": {
+        "blue": { "bg": "#E3F2FD", "text": "#0284C7" },
+        "green": { "bg": "#F0FDF4", "text": "#10B981" },
+        "red": { "bg": "#FEF2F2", "text": "#D4183D" },
+        "yellow": { "bg": "#FFFBEB", "text": "#FBBF24" },
+        "gray": { "bg": "#F3F3F5", "text": "#717182" }
+      }
+    },
+
+    "avatar": {
+      "sizes": {
+        "xs": 24,
+        "sm": 32,
+        "md": 40,
+        "lg": 48
+      },
+      "borderRadius": "50%",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "textColor": "#FFFFFF"
+    },
+
+    "statCard": {
+      "padding": 20,
+      "borderRadius": 16,
+      "backgroundColor": "#FFFFFF",
+      "border": "1px solid #E5E5EA",
+      "iconContainer": {
+        "size": 40,
+        "borderRadius": 12
+      },
+      "value": {
+        "fontSize": 32,
+        "fontWeight": 700,
+        "color": "#030213"
+      },
+      "label": {
+        "fontSize": 14,
+        "fontWeight": 400,
+        "color": "#717182"
+      },
+      "trend": {
+        "fontSize": 12,
+        "fontWeight": 500,
+        "padding": { "x": 8, "y": 4 },
+        "borderRadius": 6
+      }
+    }
+  },
+
+  "layouts": {
+    "sidebar": {
+      "width": 240,
+      "backgroundColor": "#F9FAFB",
+      "borderRight": "1px solid #E5E5EA"
+    },
+    "topbar": {
+      "height": 64,
+      "backgroundColor": "#FFFFFF",
+      "borderBottom": "1px solid #E5E5EA"
+    },
+    "gridBreakpoints": {
+      "mobile": {
+        "width": 375,
+        "columns": 1,
+        "padding": 16,
+        "gap": 12
+      },
+      "tablet": {
+        "width": 768,
+        "columns": 2,
+        "padding": 24,
+        "gap": 16
+      },
+      "desktop": {
+        "width": 1440,
+        "columns": 3,
+        "padding": 24,
+        "gap": 24
+      }
+    }
+  },
+
+  "animations": {
+    "transition": {
+      "fast": "150ms cubic-bezier(0.4, 0, 1, 1)",
+      "base": "200ms cubic-bezier(0.4, 0, 1, 1)",
+      "slow": "300ms cubic-bezier(0.4, 0, 1, 1)"
+    },
+    "easing": {
+      "linear": "cubic-bezier(0, 0, 1, 1)",
+      "in": "cubic-bezier(0.4, 0, 1, 1)",
+      "out": "cubic-bezier(0, 0, 0.2, 1)",
+      "inOut": "cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  },
+
+  "pages": {
+    "landingPage": {
+      "sections": [
+        {
+          "name": "Navigation",
+          "height": 64,
+          "components": ["logo", "navLinks", "ctaButtons"]
+        },
+        {
+          "name": "Hero",
+          "height": 600,
+          "components": ["badge", "heading", "subtitle", "buttons", "images", "statCards"]
+        },
+        {
+          "name": "Features",
+          "height": 500,
+          "components": ["sectionHeader", "featureCards"]
+        },
+        {
+          "name": "How it Works",
+          "height": 500,
+          "components": ["sectionHeader", "stepCards"]
+        },
+        {
+          "name": "Testimonials",
+          "height": 500,
+          "components": ["sectionHeader", "testimonialCards"]
+        },
+        {
+          "name": "Pricing",
+          "height": 600,
+          "components": ["sectionHeader", "pricingCards"]
+        },
+        {
+          "name": "FAQ",
+          "height": 500,
+          "components": ["sectionHeader", "accordion"]
+        },
+        {
+          "name": "CTA & Footer",
+          "height": 400,
+          "components": ["ctaSection", "footer"]
+        }
+      ]
+    },
+    "authPages": {
+      "width": 500,
+      "height": 700,
+      "sections": [
+        {
+          "name": "Header",
+          "height": 120,
+          "components": ["logo", "title", "subtitle"]
+        },
+        {
+          "name": "Form",
+          "height": 450,
+          "components": ["inputs", "buttons", "dividers", "links"]
+        },
+        {
+          "name": "Footer",
+          "height": 80,
+          "components": ["altAuthLink"]
+        }
+      ]
+    },
+    "dashboard": {
+      "sections": [
+        {
+          "name": "Sidebar",
+          "width": 240,
+          "components": ["logo", "menuItems", "collapseToggle"]
+        },
+        {
+          "name": "Topbar",
+          "height": 64,
+          "components": ["breadcrumbs", "search", "icons", "profile"]
+        },
+        {
+          "name": "Content",
+          "components": ["header", "statCards", "charts", "tables", "sections"]
+        }
+      ]
+    }
+  },
+
+  "colorPalette": {
+    "description": "Use these exact hex values for Figma color styles",
+    "primary": "#030213",
+    "white": "#FFFFFF",
+    "blue600": "#0284C7",
+    "blue500": "#0EA5E9",
+    "green600": "#10B981",
+    "purple600": "#7C3AED",
+    "amber600": "#F59E0B",
+    "red600": "#D4183D",
+    "gray50": "#F9FAFB",
+    "gray100": "#F3F3F5",
+    "gray200": "#E5E5EA",
+    "gray600": "#515159"
+  },
+
+  "usage": {
+    "figma": {
+      "step1": "Create a new Figma file",
+      "step2": "Go to Assets → Colors → Create color styles using hex values from 'colors' section",
+      "step3": "Go to Assets → Typography → Create text styles using 'typography' section",
+      "step4": "Reference spacing values from 'spacing' section for grid setup (8px base)",
+      "step5": "Use 'components' section to build Figma components with correct properties",
+      "step6": "Build pages using 'pages' section as layout guide"
+    },
+    "development": {
+      "note": "These tokens map directly to Tailwind CSS classes and CSS variables",
+      "colorExample": "bg-blue-600 = #0284C7",
+      "spacingExample": "p-6 = 24px padding",
+      "radiusExample": "rounded-2xl = 10px border-radius"
+    }
+  }
+}
