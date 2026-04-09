@@ -1,0 +1,422 @@
+{
+  "name": "EduFlow Design System",
+  "version": "1.0.0",
+  "description": "Design system configuration for EduFlow LMS Platform - Builder.io integration with Figma",
+  "author": "EduFlow Team",
+  "repository": "https://github.com/Anwer01098/PFF-Eduflow-Frontend",
+  "projectId": "eduflow-lms-2024",
+
+  "figma": {
+    "enabled": true,
+    "fileKey": "",
+    "accessToken": "",
+    "description": "Configure Figma integration for design-to-code workflow"
+  },
+
+  "designSystem": {
+    "name": "EduFlow Design System",
+    "version": "1.0",
+    "designTokensFile": "FIGMA_DESIGN_TOKENS.json",
+    "specificationFile": "FIGMA_DESIGN_SPECS.md",
+    "implementationGuide": "FIGMA_IMPLEMENTATION_GUIDE.md"
+  },
+
+  "colors": {
+    "primary": {
+      "brand": "#030213",
+      "foreground": "#FFFFFF"
+    },
+    "blue": {
+      "50": "#F0F9FF",
+      "100": "#E0F2FE",
+      "200": "#BAE6FD",
+      "500": "#0EA5E9",
+      "600": "#0284C7",
+      "700": "#0369A1"
+    },
+    "gray": {
+      "50": "#F9FAFB",
+      "100": "#F3F3F5",
+      "200": "#E5E5EA",
+      "400": "#A1A1A6",
+      "500": "#717182",
+      "600": "#515159",
+      "700": "#3F3F4F",
+      "900": "#1F1F23"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "error": "#D4183D",
+      "warning": "#FBBF24",
+      "info": "#0EA5E9"
+    }
+  },
+
+  "typography": {
+    "fontFamily": "Inter",
+    "googleFonts": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+    "scales": {
+      "h1": {
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.5
+      },
+      "h2": {
+        "fontSize": 20,
+        "fontWeight": 500,
+        "lineHeight": 1.5
+      },
+      "h3": {
+        "fontSize": 18,
+        "fontWeight": 500,
+        "lineHeight": 1.5
+      },
+      "h4": {
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.5
+      },
+      "body": {
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      },
+      "label": {
+        "fontSize": 14,
+        "fontWeight": 500,
+        "lineHeight": 1.5
+      },
+      "caption": {
+        "fontSize": 12,
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      }
+    }
+  },
+
+  "spacing": {
+    "baseUnit": 8,
+    "scale": [0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96]
+  },
+
+  "borderRadius": {
+    "sm": 6,
+    "md": 8,
+    "lg": 10,
+    "xl": 14,
+    "full": "50%"
+  },
+
+  "components": {
+    "button": {
+      "variants": ["primary", "secondary", "outline", "danger"],
+      "sizes": ["small", "medium", "large"],
+      "states": ["default", "hover", "active", "disabled", "loading"],
+      "figmaComponentName": "Button"
+    },
+    "input": {
+      "types": ["text", "email", "password", "search"],
+      "sizes": ["small", "medium"],
+      "states": ["default", "focused", "error", "disabled"],
+      "figmaComponentName": "Input Field"
+    },
+    "card": {
+      "variants": ["default", "elevated", "interactive"],
+      "figmaComponentName": "Card"
+    },
+    "badge": {
+      "sizes": ["small", "medium"],
+      "colors": ["blue", "green", "red", "yellow", "gray"],
+      "figmaComponentName": "Badge"
+    },
+    "avatar": {
+      "sizes": ["xs", "sm", "md", "lg"],
+      "figmaComponentName": "Avatar"
+    },
+    "statCard": {
+      "figmaComponentName": "StatCard"
+    },
+    "sidebarItem": {
+      "states": ["default", "hover", "active"],
+      "figmaComponentName": "Sidebar Item"
+    }
+  },
+
+  "pages": {
+    "public": [
+      {
+        "name": "Landing Page",
+        "path": "/",
+        "file": "src/app/components/landing/LandingPage.tsx",
+        "description": "Main landing page with hero, features, pricing, FAQ"
+      },
+      {
+        "name": "Login",
+        "path": "/login",
+        "file": "src/app/components/auth/LoginPage.tsx",
+        "description": "User login form"
+      },
+      {
+        "name": "Register",
+        "path": "/register",
+        "file": "src/app/components/auth/RegisterPage.tsx",
+        "description": "User registration form with role selection"
+      },
+      {
+        "name": "Verify Email",
+        "path": "/verify-email",
+        "file": "src/app/components/auth/VerifyEmailPage.tsx",
+        "description": "Email verification page"
+      },
+      {
+        "name": "Forgot Password",
+        "path": "/forgot-password",
+        "file": "src/app/components/auth/ForgotPasswordPage.tsx",
+        "description": "Password reset page"
+      }
+    ],
+    "admin": [
+      {
+        "name": "Admin Dashboard",
+        "path": "/admin/dashboard",
+        "file": "src/app/components/admin/AdminDashboard.tsx",
+        "description": "Admin overview with KPIs and charts"
+      },
+      {
+        "name": "Admin Users",
+        "path": "/admin/users",
+        "file": "src/app/components/admin/AdminUsers.tsx",
+        "description": "User management interface"
+      },
+      {
+        "name": "Teacher Approval",
+        "path": "/admin/teacher-approval",
+        "file": "src/app/components/admin/AdminTeacherApproval.tsx",
+        "description": "Teacher registration approval workflow"
+      },
+      {
+        "name": "Admin Classes",
+        "path": "/admin/classes",
+        "file": "src/app/components/admin/AdminClasses.tsx",
+        "description": "Class management"
+      },
+      {
+        "name": "Admin Settings",
+        "path": "/admin/settings",
+        "file": "src/app/components/admin/AdminSettings.tsx",
+        "description": "System configuration"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "Teacher Dashboard",
+        "path": "/teacher/dashboard",
+        "file": "src/app/components/teacher/TeacherDashboard.tsx",
+        "description": "Teacher overview with courses and submissions"
+      },
+      {
+        "name": "Teacher Courses",
+        "path": "/teacher/courses",
+        "file": "src/app/components/teacher/TeacherCourses.tsx",
+        "description": "Courses list and management"
+      },
+      {
+        "name": "Course Detail",
+        "path": "/teacher/courses/:id",
+        "file": "src/app/components/teacher/TeacherCourseDetail.tsx",
+        "description": "Individual course editor"
+      },
+      {
+        "name": "Teacher Assignments",
+        "path": "/teacher/assignments",
+        "file": "src/app/components/teacher/TeacherAssignments.tsx",
+        "description": "Assignment management"
+      },
+      {
+        "name": "Submissions",
+        "path": "/teacher/submissions",
+        "file": "src/app/components/teacher/TeacherSubmissions.tsx",
+        "description": "Student submission grading"
+      },
+      {
+        "name": "AI Analytics",
+        "path": "/teacher/ai-analytics",
+        "file": "src/app/components/teacher/TeacherAIAnalytics.tsx",
+        "description": "AI-powered student analytics"
+      }
+    ],
+    "student": [
+      {
+        "name": "Student Dashboard",
+        "path": "/student/dashboard",
+        "file": "src/app/components/student/StudentDashboard.tsx",
+        "description": "Student overview with enrolled courses"
+      },
+      {
+        "name": "Course Catalog",
+        "path": "/student/catalog",
+        "file": "src/app/components/student/StudentCatalog.tsx",
+        "description": "Browse and enroll courses"
+      },
+      {
+        "name": "Course Detail",
+        "path": "/student/courses/:id",
+        "file": "src/app/components/student/StudentCourseDetail.tsx",
+        "description": "Course content and materials"
+      },
+      {
+        "name": "Student Assignments",
+        "path": "/student/assignments",
+        "file": "src/app/components/student/StudentAssignments.tsx",
+        "description": "Assignment submission"
+      },
+      {
+        "name": "Grades",
+        "path": "/student/grades",
+        "file": "src/app/components/student/StudentGrades.tsx",
+        "description": "Grade report and progress"
+      },
+      {
+        "name": "Profile",
+        "path": "/student/profile",
+        "file": "src/app/components/student/StudentProfile.tsx",
+        "description": "User profile management"
+      }
+    ]
+  },
+
+  "framework": {
+    "name": "React",
+    "version": "18.3.1",
+    "buildTool": "Vite",
+    "buildCommand": "npm run build",
+    "devCommand": "npm run dev",
+    "devPort": 5173
+  },
+
+  "codegenConfig": {
+    "generateComponentStubs": true,
+    "generateTypeDefinitions": true,
+    "generatePropTypes": true,
+    "outputDirectory": "src/components"
+  },
+
+  "tailwindConfig": {
+    "enabled": true,
+    "version": "4.1.12",
+    "configFile": "tailwind.config.ts",
+    "cssFile": "src/styles/tailwind.css"
+  },
+
+  "exportSettings": {
+    "formats": ["svg", "png", "pdf"],
+    "defaultFormat": "svg",
+    "assetDirectory": "public/assets",
+    "figmaExportSettings": {
+      "format": "svg",
+      "scale": 1,
+      "suffix": ""
+    }
+  },
+
+  "pluginConfig": {
+    "tokensStudio": {
+      "enabled": true,
+      "tokenFile": "FIGMA_DESIGN_TOKENS.json",
+      "syncDirection": "figma-to-code",
+      "autoSync": true
+    },
+    "builderIO": {
+      "enabled": true,
+      "apiKey": "YOUR_BUILDER_IO_API_KEY",
+      "org": "YOUR_ORG",
+      "description": "Configure with your Builder.io credentials"
+    },
+    "designTokens": {
+      "enabled": true,
+      "tokenFormat": "json",
+      "tokenMappings": {
+        "colors": "src/styles/theme.css",
+        "typography": "src/styles/fonts.css",
+        "spacing": "tailwind.config.ts"
+      }
+    }
+  },
+
+  "contentMapping": {
+    "components": {
+      "Button": {
+        "figmaName": "Button",
+        "codePath": "src/components/Button.tsx",
+        "variants": ["primary", "secondary", "outline", "danger"]
+      },
+      "Input": {
+        "figmaName": "Input Field",
+        "codePath": "src/components/Input.tsx",
+        "variants": ["text", "email", "password", "search"]
+      },
+      "Card": {
+        "figmaName": "Card",
+        "codePath": "src/components/Card.tsx",
+        "variants": ["default", "elevated", "interactive"]
+      }
+    },
+    "pages": {
+      "LandingPage": {
+        "figmaPageName": "Landing Page",
+        "codePath": "src/app/components/landing/LandingPage.tsx",
+        "route": "/"
+      },
+      "LoginPage": {
+        "figmaPageName": "Login",
+        "codePath": "src/app/components/auth/LoginPage.tsx",
+        "route": "/login"
+      },
+      "RegisterPage": {
+        "figmaPageName": "Register",
+        "codePath": "src/app/components/auth/RegisterPage.tsx",
+        "route": "/register"
+      }
+    }
+  },
+
+  "devServer": {
+    "host": "localhost",
+    "port": 5173,
+    "https": false,
+    "open": true
+  },
+
+  "buildSettings": {
+    "mode": "development",
+    "minify": false,
+    "sourcemaps": true,
+    "polyfills": []
+  },
+
+  "environment": {
+    "development": {
+      "apiUrl": "http://localhost:3000/api",
+      "debug": true
+    },
+    "production": {
+      "apiUrl": "https://api.eduflow.com",
+      "debug": false
+    }
+  },
+
+  "metadata": {
+    "created": "2024",
+    "lastUpdated": "2024",
+    "team": "EduFlow Team",
+    "license": "MIT",
+    "documentation": "https://github.com/Anwer01098/PFF-Eduflow-Frontend"
+  },
+
+  "notes": {
+    "figmaIntegration": "This file is used by Figma plugins (Tokens Studio, Design Tokens, etc.) to sync design tokens and components with your codebase",
+    "pluginSetup": "1. Install Figma plugin (Tokens Studio recommended)\n2. Import this builder.json file\n3. Configure API keys if using Builder.io integration\n4. Enable auto-sync for real-time updates",
+    "tokenSync": "Design tokens in FIGMA_DESIGN_TOKENS.json are automatically synced to CSS variables and Tailwind classes",
+    "componentMapping": "Components defined here map Figma component names to code paths for seamless design-to-code workflow"
+  }
+}
